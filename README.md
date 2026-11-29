@@ -1,2 +1,3 @@
-# Lead-to-Opportunity-CRM
-Salesforce CRM project demonstrating Duplicate Management, Lead Management, Opportunity Management, Automation, Flows, Validation Rules , Sharing and Security and Users &amp; Roles
+#Salesforce Lead to Opportunity CRM
+1. Project Overview
+This project is a hands-on Salesforce Administration project developed using Sales Cloud. It focuses on managing the sales process, starting from lead creation and qualification through opportunity management and closure. 
