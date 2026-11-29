@@ -29,8 +29,8 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Duplicate Management
 
-- Account Duplicate Management
-- Lead Duplicate Management
-- Contact Duplicate Management
+- Account Duplicate Rules and Matching Rules.
+- Lead Duplicate Rules and Matching Rules.
+- Contact Duplicate Rules and Matching Rules.
   
 
