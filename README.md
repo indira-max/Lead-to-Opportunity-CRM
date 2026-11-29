@@ -31,6 +31,6 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 - Account Duplicate Management
 - Lead Duplicate Management
-- Opportunity Duplicate Management
+- Contact Duplicate Management
   
 
