@@ -27,3 +27,10 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Email Automation
 - Opportunity Compact layout, Dynamic Forms and Actions and Validation rules.
 
+### Duplicate Management
+
+- Account Duplicate Management
+- Lead Duplicate Management
+- Opportunity Duplicate Management
+  
+
