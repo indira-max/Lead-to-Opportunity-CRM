@@ -12,15 +12,18 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Lead Management
 
-- Custom fields for Budget, Product Interest and Follow-up Date.
+- Lead Auto-Response Rule
 - Lead scoring based on Budget and Rating.
 - Lead Assignment Rules using queues.
 - Lead conversion and duplicate identification.
+- Lead Compact layout,Formulas, Dynamic forms and Actions
+- Lead Scoping Rule
 
 ### Opportunity Management
 
--Enterprise Sales and SMB Sales record types.
--Validation rules for Close Date, Competitor and Closed Won opportunities.
--Discount approval process based on discount percentage.
-
+- Enterprise Sales and SMB Sales record types.
+- Discount approval process based on discount percentage.
+- Sales Process and Enterprise Sales Path
+- Email Automation
+- Opportunity Compact layout, Dynamic Forms and Actions and Validation rules.
 
