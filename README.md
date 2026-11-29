@@ -15,7 +15,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Lead Auto-Response Rule
 - Lead scoring based on Budget and Rating.
 - Lead Assignment Rules using queues.
-- Lead conversion and duplicate identification.
+- Lead conversion .
 - Lead Compact layout,Formulas, Dynamic forms and Actions
 - Lead Scoping Rule
 
