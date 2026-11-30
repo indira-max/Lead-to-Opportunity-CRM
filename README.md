@@ -4,7 +4,7 @@
 
 This project is a hands-on Salesforce Administration project developed using Sales Cloud. It focuses on managing the sales process, starting from lead creation and qualification through opportunity management and closure.
 
-## 2.Project Environment
+## 2. Project Environment
 
 The application was developed and tested in a Salesforce Trailhead Playground using Salesforce Lightning Experience.
 
@@ -34,8 +34,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Duplicate Management
 
-- Account Duplicate Rules and Matching Rules.
-- Lead Duplicate Rules and Matching Rules.
-- Contact Duplicate Rules and Matching Rules.
-  
+- Created Matching Rules for Accounts, Leads, and Contacts.
+- Configured Duplicate Rules to identify duplicate records.
+- Tested duplicate record identification using matching criteria.
 
