@@ -19,7 +19,9 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
  ## Lead Automation
 
-
+- Configured Lead Assignment Rules to route leads to queues based on Lead Source.
+- Created a Lead Auto-Response Rule to acknowledge incoming leads.
+- Created email templates for lead creation and qualification notifications.
 
 ### Opportunity Management
 
