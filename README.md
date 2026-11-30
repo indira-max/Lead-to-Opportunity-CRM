@@ -23,6 +23,12 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Created a Lead Auto-Response Rule to acknowledge incoming leads.
 - Created email templates for lead creation and qualification notifications.
 
+## Lead Conversion and Data Management 
+
+- Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
+- Implemented Lead List Views to organize and filter leads.
+- Implemented a Lead Scoping Rule.
+
 ### Opportunity Management
 
 - Created Enterprise Sales and SMB Sales Opportunity Record Types.
