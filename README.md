@@ -25,7 +25,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 - Created Enterprise Sales and SMB Sales Opportunity Record Types.
 - Configured Sales Processes for different sales categories.
-- Implemented an Enterprise Sales Path and Enterprise Sales Path to guide users through sales stages.
+- Implemented an Enterprise Sales Path and SMB Sales Path to guide users through sales stages.
 - Configured Validation Rules to enforce business requirements.
 - Implemented a Discount Approval Process based on discount percentages.
 - Configured Email Automation for opportunity-related processes.
