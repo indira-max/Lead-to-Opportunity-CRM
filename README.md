@@ -12,14 +12,12 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Lead Management
 
+ ## Lead Configuration
+ 
 - Created custom Lead fields, including Product Interest, Budget, and Follow-Up Date.
-- Configured Lead Assignment Rules to route leads to different queues based on Lead Source.
-- Created a Lead Auto-Response Rule to acknowledge incoming leads
-- Created Email templates for sending Email when lead is created and informing leads that there lead has been qualified.
-- Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
-- Implemented Lead List Views to organize and filter leads.
-- Configured Compact Layouts, Dynamic Forms, and Actions.
-- Implemented a Lead Scoping Rule and Created formula fields.
+- 
+Configured Compact Layouts, Dynamic Forms, Actions, and formula fields.
+
 
 ### Opportunity Management
 
