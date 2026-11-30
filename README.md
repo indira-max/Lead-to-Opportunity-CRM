@@ -23,11 +23,14 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Opportunity Management
 
-- Enterprise Sales and SMB Sales record types.
-- Discount approval process based on discount percentage.
-- Sales Process and Enterprise Sales Path
-- Email Automation
-- Opportunity Compact layout, Dynamic Forms and Actions and Validation rules.
+- Created Enterprise Sales and SMB Sales Opportunity Record Types.
+- Configured Sales Processes for different sales categories.
+- Implemented an Enterprise Sales Path to guide users through sales stages.
+- Configured Validation Rules to enforce business requirements.
+- Implemented a Discount Approval Process based on discount percentages.
+- Configured Email Automation for opportunity-related processes.
+- Created Compact Layouts, Dynamic Forms, and Actions.
+
 
 ### Duplicate Management
 
