@@ -15,8 +15,10 @@ The application was developed and tested in a Salesforce Trailhead Playground us
  ## Lead Configuration
  
 - Created custom Lead fields, including Product Interest, Budget, and Follow-Up Date.
-- 
-Configured Compact Layouts, Dynamic Forms, Actions, and formula fields.
+- Configured Compact Layouts, Dynamic Forms, Actions, and formula fields.
+
+ ## Lead Automation
+
 
 
 ### Opportunity Management
