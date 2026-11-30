@@ -13,7 +13,6 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Lead Management
 
 - Created custom Lead fields, including Product Interest, Budget, and Follow-Up Date.
-- Implemented Lead Scoring using Budget and Rating.
 - Configured Lead Assignment Rules to route leads to different queues based on Lead Source.
 - Created a Lead Auto-Response Rule to acknowledge incoming leads.
 - Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
@@ -25,7 +24,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 - Created Enterprise Sales and SMB Sales Opportunity Record Types.
 - Configured Sales Processes for different sales categories.
-- Implemented an Enterprise Sales Path to guide users through sales stages.
+- Implemented an Enterprise Sales Path and Enterprise Sales Path to guide users through sales stages.
 - Configured Validation Rules to enforce business requirements.
 - Implemented a Discount Approval Process based on discount percentages.
 - Configured Email Automation for opportunity-related processes.
