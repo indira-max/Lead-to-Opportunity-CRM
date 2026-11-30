@@ -12,12 +12,14 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Lead Management
 
-- Lead Auto-Response Rule
-- Lead scoring based on Budget and Rating.
-- Lead Assignment Rules using queues.
-- Lead conversion .
-- Lead Compact layout,Formulas, Dynamic forms and Actions
-- Lead Scoping Rule
+- Created custom Lead fields, including Product Interest, Budget, and Follow-Up Date.
+- Implemented Lead Scoring using Budget and Rating.
+- Configured Lead Assignment Rules to route leads to different queues based on Lead Source.
+- Created a Lead Auto-Response Rule to acknowledge incoming leads.
+- Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
+- Implemented Lead List Views to organize and filter leads.
+- Configured Compact Layouts, Dynamic Forms, and Actions.
+- Implemented a Lead Scoping Rule.
 
 ### Opportunity Management
 
