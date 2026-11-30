@@ -14,11 +14,12 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 - Created custom Lead fields, including Product Interest, Budget, and Follow-Up Date.
 - Configured Lead Assignment Rules to route leads to different queues based on Lead Source.
-- Created a Lead Auto-Response Rule to acknowledge incoming leads.
+- Created a Lead Auto-Response Rule to acknowledge incoming leads
+- Created Email templates for sending Email when lead is created and informing leads that there lead has been qualified.
 - Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
 - Implemented Lead List Views to organize and filter leads.
 - Configured Compact Layouts, Dynamic Forms, and Actions.
-- Implemented a Lead Scoping Rule.
+- Implemented a Lead Scoping Rule and Created formula fields.
 
 ### Opportunity Management
 
@@ -36,4 +37,34 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Created Matching Rules for Accounts, Leads, and Contacts.
 - Configured Duplicate Rules to identify duplicate records.
 - Tested duplicate record identification using matching criteria.
+
+### Security and Access Management
+
+ ## Users and Roles
+
+- Created Salesforce users for the sales team.
+- Created a Role Hierarchy consisting of Sales Director, Sales Manager, and Sales Representative.
+- Assigned users to their respective roles.
+- Configured the organizational reporting structure.(listview, rolehierarcy)
+
+## Profiles and Field-Level Security (FLS)
+
+- Configured a custom Profile for sales users.
+- Configured Field-Level Security for Budget and Rating fields on the Lead object.
+- Set appropriate field permissions to control field visibility and edit access.
+- Configured Rating fields as Read-Only where required.
+
+## Organization-Wide Defaults (OWD)
+
+- Configured OWD for Leads, Accounts, and Opportunities as Private to establish baseline record-level access.
+
+## Sharing Rules
+
+- Configured Opportunity Sharing Rules to extend record access to the appropriate sales users or groups based on sharing criteria.
+
+## Role based Record Visibility
+
+- Configured Role Hierarchy to support record visibility between Sales Representatives, Sales Managers, and Sales Directors.
+- Reviewed record access based on organizational roles and sharing settings.
+
 
