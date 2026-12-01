@@ -106,7 +106,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ## Sharing Rules
 
-- Configured Opportunity Sharing Rules to extend record access to the appropriate sales users or groups based on sharing criteria.
+- Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
 
 ## Role based Record Visibility
 
