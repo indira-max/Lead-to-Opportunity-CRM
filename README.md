@@ -29,6 +29,14 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Implemented Lead List Views to organize and filter leads.
 - Implemented a Lead Scoping Rule.
 
+## Email Template and Automation  
+
+- Created email templates for Lead-related notifications.
+- Configured email automation to send notifications using these templates.
+  - Project Scenarios
+  - Lead Qualified Email - Notifies the customer that their Lead has been qualified.
+  - Welcome Email - Sends a welcome email when a new Lead is created.
+  
 ### Opportunity Management
 
 ## Opportunity Configuration
@@ -67,10 +75,10 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Created email templates for Opportunity-related notifications.
 - Configured email automation to send notifications using these templates.
   - Project Scenarios:
-
-Add your email template names and their purposes here.
-
-
+  - Opportunity Creation Email – Notifies the customer when a new Opportunity is created.
+  - Opportunity Closed Won Email – Notifies the customer when the Opportunity is successfully won.
+  - Opportunity Closed Lost Email – Notifies the customer when the Opportunity is lost.
+ 
 ### Duplicate Management
 
 - Created Matching Rules for Accounts, Leads, and Contacts.
@@ -89,9 +97,8 @@ Add your email template names and their purposes here.
 ## Profiles and Field-Level Security (FLS)
 
 - Configured a custom Profile for sales users.
-- Configured Field-Level Security for Budget and Rating fields on the Lead object.
+- Configured Field-Level Security on the Lead object, setting the Budget and Rating fields as Visible and Read Only.
 - Set appropriate field permissions to control field visibility and edit access.
-- Configured Rating fields as Read-Only where required.
 
 ## Organization-Wide Defaults (OWD)
 
