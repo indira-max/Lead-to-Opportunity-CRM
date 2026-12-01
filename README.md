@@ -12,24 +12,24 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Lead Management
 
- ## Lead Configuration
+ ### Lead Configuration
  
 - Created custom Lead fields, including Product Interest, Budget, Lead Score, Product Interest and Follow-Up Date.
 - Configured Compact Layouts, Dynamic Forms, Actions, and formula fields.
 
- ## Lead Automation
+ ### Lead Automation
 
 - Configured Lead Assignment Rules to route leads to queues based on Lead Source.
 - Created a Lead Auto-Response Rule to acknowledge incoming leads.
 - Created email templates for lead creation and qualification notifications.
 
-## Lead Conversion and Data Management 
+### Lead Conversion and Data Management 
 
 - Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
 - Implemented Lead List Views to organize and filter leads.
 - Implemented a Lead Scoping Rule.
 
-## Email Template and Automation  
+### Email Template and Automation  
 
 - Created email templates for Lead-related notifications.
 - Configured email automation to send notifications using these templates.
@@ -39,14 +39,14 @@ The application was developed and tested in a Salesforce Trailhead Playground us
   
 ### Opportunity Management
 
-## Opportunity Configuration
+### Opportunity Configuration
 
 - Created Enterprise Sales and SMB Sales Opportunity Record Types.
 - Configured Sales Processes for different sales categories.
 - Implemented Enterprise Sales Path and SMB Sales Path to guide users through sales stages.
 - Created Compact Layouts, Dynamic Forms, and Actions.
 
-## Validation Rules
+### Validation Rules
 
 - Configured validation rules to enforce opportunity business requirements.
 - Project Scenarios:
@@ -57,7 +57,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
     - Amount is required before an Opportunity can be marked Closed Won.
     - Opportunity Amount is required before moving to Proposal.
 
-## Approval Process
+### Approval Process
 
 - Implemented a Discount Approval Process on Opportunity.
 - Configured two approval steps.
@@ -70,7 +70,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
   - Unlocked the Opportunity record after rejection.
   - Sent an email alert notifying that the discount was rejected.
 
-## Email Template and Automation    
+### Email Template and Automation    
 
 - Created email templates for Opportunity-related notifications.
 - Configured email automation to send notifications using these templates.
@@ -87,24 +87,24 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Security and Access Management
 
- ## Users and Roles
+ ### Users and Roles
 
 - Created Salesforce users for the sales team.
 - Created a Role Hierarchy consisting of Sales Director, Sales Manager, and Sales Representative.
 - Assigned users to their respective roles.
 - Configured the organizational reporting structure.(listview, rolehierarcy)
 
-## Profiles and Field-Level Security (FLS)
+### Profiles and Field-Level Security (FLS)
 
 - Configured a custom Profile for sales users.
 - Configured Field-Level Security on the Lead object, setting the Budget and Rating fields as Visible and Read Only.
 - Set appropriate field permissions to control field visibility and edit access.
 
-## Organization-Wide Defaults (OWD)
+### Organization-Wide Defaults (OWD)
 
 - Configured OWD for Leads, Accounts, and Opportunities as Private to establish baseline record-level access.
 
-## Sharing Rules
+### Sharing Rules
 
 - Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
 
