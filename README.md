@@ -62,6 +62,13 @@ The application was developed and tested in a Salesforce Trailhead Playground us
   - Unlocked the Opportunity record after rejection.
   - Sent an email alert notifying that the discount was rejected.
 
+## Email Template and Automation    
+
+- Created email templates for Opportunity-related notifications.
+- Configured email automation to send notifications using these templates.
+  - Project Scenarios:
+
+Add your email template names and their purposes here.
 
 
 ### Duplicate Management
