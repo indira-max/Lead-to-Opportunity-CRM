@@ -31,13 +31,37 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 
 ### Opportunity Management
 
+## Opportunity Configuration
+
 - Created Enterprise Sales and SMB Sales Opportunity Record Types.
 - Configured Sales Processes for different sales categories.
-- Implemented an Enterprise Sales Path and SMB Sales Path to guide users through sales stages.
-- Configured Validation Rules to enforce business requirements.
-- Implemented a Discount Approval Process based on discount percentages.
-- Configured Email Automation for opportunity-related processes.
+- Implemented Enterprise Sales Path and SMB Sales Path to guide users through sales stages.
 - Created Compact Layouts, Dynamic Forms, and Actions.
+
+## Validation Rules
+
+- Configured validation rules to enforce opportunity business requirements.
+- Project Scenarios:
+   	- Close Date cannot be in the past.
+   	- Competitor Field is required for Enterprise Sales Opportunities.
+   	- Select a Lost Reason before closing the Opportunity.
+   	- Enter the Next Step before moving to Negotiation.
+    - Amount is required before an Opportunity can be marked Closed Won.
+    - Opportunity Amount is required before moving to Proposal.
+
+## Approval Process
+
+- Implemented a Discount Approval Process on Opportunity.
+- Configured two approval steps.
+   - 10%–20% Discount: Routed to the Sales Manager for approval.
+   - Above 20% Discount: Routed to the Sales Director for approval.
+- Configured Final Approval Actions:
+   - Locked the Opportunity record after approval.
+   - Updated the Approval Status field.
+- Configured Final Rejection Actions:
+  - Unlocked the Opportunity record after rejection.
+  - Sent an email alert notifying that the discount was rejected.
+
 
 
 ### Duplicate Management
